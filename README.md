@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  IT support • Software development • Websites • Networks
+  IT hardware • Networking • Managed IT services
 </p>
 
 <p align="center">
@@ -22,44 +22,47 @@
 
 ---
 
-## Technology that works for your business
+## IT for small and medium-sized businesses
 
-We help small businesses keep their technology running,
-connect their systems and bring new ideas to life.
+We help you choose and set up computers, connect your office and keep your systems running.
+Whether you’re opening your first office or upgrading an existing network, we can handle the
+installation and support your team day to day.
 
-With onsite support in **Peterborough and surrounding areas**
-and **remote support across the UK**, we provide clear advice
-and practical solutions built around your business.
+We offer [onsite support in Peterborough](https://kbyte.co.uk/it-support-peterborough/) and
+surrounding areas, plus [remote support across the UK](https://kbyte.co.uk/it-support-uk/).
 
-## What we do
+## IT hardware, networking and support
 
 | Service | How we help |
 | :--- | :--- |
-| 🖥️ **[IT support in Peterborough](https://kbyte.co.uk/it-support-peterborough/)** | Local assistance and practical help with everyday business IT. |
-| 🛠️ **[Managed IT services](https://kbyte.co.uk/it-services/)** | Ongoing support, maintenance and technology planning. |
-| 💻 **[Bespoke software development](https://kbyte.co.uk/custom-software-development/)** | Business applications, dashboards, API integrations and automation. |
-| 🌐 **[Websites and online shops](https://kbyte.co.uk/website-design-ecommerce/)** | Business websites and ecommerce solutions. |
-| 🔌 **[Networks and infrastructure](https://kbyte.co.uk/business-network-installation/)** | Cabling, Wi-Fi, servers and connected workplaces. |
-| 📡 **[IoT and connected hardware](https://kbyte.co.uk/custom-software-development/)** | ESP32, Arduino and Raspberry Pi software integration. |
+| 🖥️ **[IT hardware](https://kbyte.co.uk/business-network-installation/)** | Choose and configure computers, printers, servers and shared storage for your team. |
+| 🔌 **[Networks and infrastructure](https://kbyte.co.uk/business-network-installation/)** | Install structured cabling, fibre and business Wi-Fi, with separate access for guests. |
+| 🛠️ **[Managed IT services](https://kbyte.co.uk/it-services/)** | Maintain computers, manage Microsoft 365 accounts, apply updates and check backups. |
+| 🎧 **[IT support and helpdesk](https://kbyte.co.uk/it-support-helpdesk-services/)** | Resolve issues with email, sign-ins, shared files and network connections. |
+| 🛡️ **[Cyber security](https://kbyte.co.uk/cyber-security/)** | Review device security, tighten access controls and help you prepare for a Cyber Essentials assessment. |
+| 🚀 **[New business IT setup](https://kbyte.co.uk/startup-it-services/)** | Set up your business phone number, domain, email, staff accounts and office equipment before launch. |
 
-## A practical approach
+## Websites, SEO and software development
 
-- **Understand your business** — start with your needs and priorities.
-- **Explain the options** — clear advice without unnecessary jargon.
-- **Agree the work** — defined scope, responsibilities and costs.
-- **Support your next step** — technology that helps your business move forward.
+| Service | How we help |
+| :--- | :--- |
+| 🌐 **[Websites and online shops](https://kbyte.co.uk/website-design-ecommerce/)** | Build mobile-friendly websites and online shops with integrated payments. |
+| 🔎 **[Search engine optimisation (SEO)](https://kbyte.co.uk/seo-services-peterborough/)** | Audit your site, fix technical issues and improve service pages for local searches. |
+| 🔧 **[WordPress support](https://kbyte.co.uk/wordpress-support-services/)** | Fix faults and improve loading times on WordPress sites and WooCommerce shops. |
+| 💻 **[Bespoke software and IoT](https://kbyte.co.uk/custom-software-development/)** | Build dashboards, automate tasks through APIs and integrate ESP32, Arduino and Raspberry Pi devices. |
+| 📱 **[Mobile app development](https://kbyte.co.uk/mobile-app-development/)** | Develop iOS and Android apps that connect customers and staff to your existing systems. |
 
 ## Let’s talk
 
-Have a technical problem or a project in mind?
+[**Tell us what you need**](https://kbyte.co.uk/contact/), whether it’s help with a fault,
+a new installation or ongoing IT support.
 
-**Consultancy is free of charge.** Implementation, equipment,
-subscriptions and ongoing services are agreed separately.
+**Consultancy is free of charge.** We explain your options and agree the scope and costs
+of any work, equipment, subscriptions or ongoing support with you before we start.
 
 🌐 **Website:** [kbyte.co.uk](https://kbyte.co.uk/)  
 ✉️ **Email:** [info@kbyte.co.uk](mailto:info@kbyte.co.uk)  
-📞 **Phone:** 0333 242 1511  
-📍 **Coverage:** Peterborough and surrounding areas · UK-wide remote support
+📞 **Phone:** 0333 242 1511
 
 ---
 
